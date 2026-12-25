@@ -1,7 +1,7 @@
-{
-  "name": "cleartab-server",
+﻿{
+  "name": "cleartab-backend",
   "version": "1.0.0",
-  "description": "ClearTab REST API — authentication, groups, expenses, and settlements",
+  "description": "ClearTab REST API - authentication, groups, expenses, and settlements",
   "type": "module",
   "main": "server.js",
   "engines": {
@@ -22,3 +22,4 @@
     "mongoose": "^9.13.6"
   }
 }
+

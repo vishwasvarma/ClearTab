@@ -4,3 +4,7 @@ node_modules/
 dist/
 .DS_Store
 *.log
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/node_modules

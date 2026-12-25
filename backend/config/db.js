@@ -4,7 +4,7 @@ const connectDB = async () => {
   const uri = process.env.MONGODB_URI;
 
   if (!uri) {
-    throw new Error('MONGODB_URI is missing. Copy server/.env.example to server/.env and set it.');
+    throw new Error('MONGODB_URI is missing. Copy backend/.env.example to backend/.env and set it.');
   }
 
   try {
