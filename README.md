@@ -1,6 +1,5 @@
 ﻿# ClearTab
-
-Shared roommate & trip expense splitter (Mini-Splitwise) built with the MERN stack.
+A Expense tracking system
 
 ## 1. Project Description & Live Links
 
@@ -48,7 +47,7 @@ ClearTab/
       groupController.js
       expenseController.js
     middleware/
-      authMiddleware.js        # Bearer JWT protect middleware
+      authMiddleware.js        
       errorHandler.js
     models/
       User.js
