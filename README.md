@@ -37,12 +37,12 @@ ClearTab/
   .gitignore
   README.md
   local_run.md
-  backend/                     # Express REST API (Render)
+  backend/                     
     .env.example
     package.json
-    server.js                  # app entry, CORS, routes, health check
+    server.js                  
     config/
-      db.js                    # MongoDB connection
+      db.js                    
     controllers/
       authController.js
       groupController.js
@@ -59,20 +59,20 @@ ClearTab/
       groupRoutes.js
       expenseRoutes.js
     services/
-      settlementService.js     # pure split/balance/simplification math
-      linkInvites.js           # auto-links pending invites by email
+      settlementService.js     
+      linkInvites.js           
     scripts/
-      verifySettlement.js      # settlement math verification script
+      verifySettlement.js      
     utils/
       ApiError.js
       asyncHandler.js
       generateToken.js
       validators.js
-  frontend/                    # React + Vite app (GitHub Pages)
+  frontend/                    
     .env.example
     index.html
     package.json
-    vite.config.js             # base: './' for GitHub Pages
+    vite.config.js             
     tailwind.config.js
     postcss.config.js
     public/
@@ -80,13 +80,13 @@ ClearTab/
       2.dashborad.png
       3.expenses.png
     src/
-      main.jsx                 # GoogleOAuthProvider + HashRouter + contexts
-      App.jsx                  # routes
-      api.js                   # Axios instance (VITE_API_URL) + Bearer token
+      main.jsx                 
+      App.jsx                  
+      api.js                   
       index.css
       utils.js
       context/
-        AuthContext.jsx        # JWT persistence, /auth/me bootstrap, 401 logout
+        AuthContext.jsx        
         ToastContext.jsx
       components/
         ProtectedRoute.jsx
